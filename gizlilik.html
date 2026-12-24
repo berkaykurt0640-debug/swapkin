@@ -13,48 +13,61 @@
 </head>
 <body>
 <h1>Swapkin Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<p class="not">Swapkin (Android ve iOS) için. Son güncelleme: 22 Aralık 2026</p>
-
-<p>Bu metin Swapkin'in şu anki örnek sürümü için geçerlidir. <b>Bu sürümde Swapkin'in bir sunucusu yoktur.</b> Hesabın, ilanların, mesajların ve konumun yalnızca kendi telefonunda saklanır; bize gönderilmez ve biz bunlara erişemeyiz.</p>
+<p class="not">Swapkin (Android ve iOS), sürüm 1.0 ve sonrası. Son güncelleme: 24 Aralık 2026</p>
 
 <h2>1. Veri sorumlusu</h2>
 <p>Ahmet Berkay Kurt (bireysel geliştirici, Moss &amp; Pixel). İletişim: <a href="mailto:berkay.kurt0640@gmail.com?subject=Swapkin%20gizlilik">berkay.kurt0640@gmail.com</a></p>
 
-<h2>2. Telefonunda işlenen veriler</h2>
+<h2>2. Hesap nasıl çalışır</h2>
+<p>Swapkin'de şifre ve doğrulama kodu yoktur. "Hesap oluştur" dediğinde telefonunda rastgele bir kimlikle bir <b>cihaz hesabı</b> açılır; giriş bilgisi yalnız o telefonda durur. Hesabını Google'a bağlamadıysan, uygulamayı kaldırınca bu hesaba bir daha giremezsin ve verilerin sunucuda kalır. Silmek için kaldırmadan önce <i>Ayarlar › Hesabımı sil</i>'i kullan ya da bize yaz.</p>
+<p><b>Google ile yedek (Android, isteğe bağlı):</b> "Google ile devam et" ya da <i>Ayarlar › Hesap yedeği</i> ile hesabını Google hesabına bağlarsan, Google bize e-posta adresini, adını, profil fotoğrafının adresini ve hesap kimliğini verir. Bunlar giriş kaydında saklanır ve yalnız hesabına yeniden girmen için kullanılır; profilinde gösterilmez. Google şifreni görmeyiz.</p>
+<p>Hesap oluşturmadan ilanlara bakabilirsin; bu durumda senin adına bir kayıt açılmaz.</p>
+
+<h2>3. İşlenen veriler</h2>
 <ul>
-<li><b>Hesap bilgileri:</b> ad soyad, şehir, telefon numaran ya da e-posta adresin. Örnek sürümde SMS ya da e-posta doğrulaması yapılmaz; numaran ve adresin hiçbir yere gönderilmez.</li>
-<li><b>İlanlar:</b> başlık, açıklama, fiyat ya da takas tercihi, fotoğraf ve videolar, ilanın konumu. Fotoğraflar küçültülürken içlerindeki konum (GPS) dahil tüm ek bilgiler silinir.</li>
-<li><b>Kullanım verileri:</b> mesajlar ve teklifler, favoriler, son aramalar, değerlendirmeler, bildirim tercihleri.</li>
-<li><b>Konum:</b> yalnızca izin verirsen; yakındaki ilanları göstermek ve ilanın konumunu seçmek için. İlan konumu varsayılan olarak 150–300 metre kaydırılarak saklanır; "Tam konum"u seçersen seçtiğin nokta olduğu gibi kullanılır.</li>
+<li><b>Profil (herkese açık):</b> ad soyad, şehir, istersen "hakkında" yazın, üyelik yılın, tamamladığın takas sayısı.</li>
+<li><b>İletişim bilgileri (isteğe bağlı, herkese açık değil):</b> telefon numaran ve e-postan. Yalnızca iletişim isteğini onayladığın kişiye, yalnızca seçtiğin kanallar gösterilir. Doğrulanmaz.</li>
+<li><b>İlanlar (herkese açık):</b> başlık, açıklama, kategori, fiyat ya da takas tercihi, fotoğraflar, il, ilçe, mahalle ve harita noktası. Nokta varsayılan olarak 150–300 metre kaydırılır; "Tam konum"u seçersen seçtiğin nokta aynen gösterilir. Fotoğraflardaki konum (GPS) dahil tüm ek bilgiler yüklenmeden önce telefonunda silinir.</li>
+<li><b>Mesajlar, iletişim istekleri, teklifler, takas beğenileri:</b> yalnız sen ve karşı taraf görür. Uçtan uca şifreli değildir: güvenlik, şikâyet incelemesi ve yasal yükümlülük gerektirdiğinde platformu işleten olarak sunucudaki kayıtlara erişebiliriz.</li>
+<li><b>Değerlendirmeler (herkese açık):</b> puan ve yorum.</li>
+<li><b>Kullanım kayıtları:</b> favorilerin ve baktığın ilanlar (ilan sahibi yalnız sayıyı görür), engellediğin kişiler, gönderdiğin şikâyetler.</li>
+<li><b>Bildirim kimliği (Android):</b> uygulama kapalıyken bildirim gönderebilmek için telefonunun Google (Firebase) bildirim kimliği ve kapattığın bildirim türleri.</li>
+<li><b>Teknik kayıtlar:</b> sunucuya bağlanırken IP adresin ve uygulama bilgisi, güvenlik kayıtlarında sınırlı süre tutulur.</li>
+<li><b>Yalnız telefonunda kalanlar:</b> oturum anahtarı, okundu bilgisi, geçtiğin takas kartları, son aramalar.</li>
+</ul>
+<p><b>Konum izni:</b> yalnızca izin verirsen, yakındaki ilanları göstermek ve ilanının konumunu seçmek için kullanılır. Bulunduğun yer sunucuya ancak ilan konumu olarak seçersen gider.</p>
+
+<h2>4. Amaç ve hukuki sebep</h2>
+<p>Veriler hesabının oluşturulması, ilanlarının yayınlanması, alıcı ile satıcının buluşturulması, sana bildirim gönderilmesi, platform güvenliği ve yasal yükümlülükler için işlenir. Hukuki sebepler: KVKK m.5/2-c (sözleşmenin kurulması ve ifası), m.5/2-ç (hukuki yükümlülük) ve m.5/2-f (platform güvenliği için meşru menfaat). Konum için ayrıca telefonunun iznini verirsin; izni telefon ayarlarından geri alabilirsin.</p>
+
+<h2>5. Aktarım ve hizmet sağlayıcılar</h2>
+<ul>
+<li><b>Supabase (sunucu, veri tabanı ve dosya deposu):</b> verilerin Almanya'da (Frankfurt) bulunan sunucularda tutulur; hizmet sağlayıcı ABD merkezlidir. Bu, verilerinin yurt dışına aktarılması demektir (KVKK m.9).</li>
+<li><b>Bildirimler (Google Firebase Cloud Messaging, Android):</b> bildirim gönderilirken telefonunun bildirim kimliği ve kısa bildirim metni (ör. gönderenin adı ve ilan başlığı) Google'ın yurt dışındaki sunucularından geçer. Mesajlarının metni bildirime konmaz. Bildirimleri <i>Ayarlar › Bildirimler</i>'den ya da telefon ayarlarından kapatabilirsin.</li>
+<li><b>Google ile giriş (seçersen):</b> giriş Google üzerinden yapılır; Google'ın kendi gizlilik kuralları uygulanır.</li>
+<li><b>Harita (OpenStreetMap Vakfı, Birleşik Krallık ve AB):</b> harita yüklenirken IP adresin ve baktığın bölge iletilir. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OSM gizlilik politikası</a></li>
+<li><b>Adres bulma:</b> konumdan şehir ve semt adı bulmak için telefonunun yerleşik hizmeti (Android'de Google, iOS'ta Apple) kullanılır.</li>
+<li><b>WhatsApp, telefon, e-posta:</b> birine bu yollarla ulaşmayı sen seçersen ilgili uygulama açılır; o görüşme o uygulamanın kurallarına tabidir.</li>
+<li><b>Yetkili kurumlar:</b> kanunen zorunlu olduğunda.</li>
 </ul>
 
-<h2>3. Amaç ve hukuki sebep</h2>
-<p>Bu veriler hesabının oluşturulması, ilanlarının yayınlanması, alıcı ile satıcının buluşturulması ve platform güvenliği için işlenir. Hukuki sebep, KVKK m.5/2-c (hizmet sözleşmesinin kurulması ve ifası) ve m.5/2-f'dir (platform güvenliği için meşru menfaat). Konum için ayrıca telefonunun konum iznini verirsin; izni dilediğin zaman telefon ayarlarından geri alabilirsin.</p>
+<h2>6. Reklam, analiz, satış</h2>
+<p>Swapkin'de reklam ve analiz aracı yoktur, reklam kimliği toplanmaz. Kişisel verilerin satılmaz ve reklam amacıyla paylaşılmaz.</p>
 
-<h2>4. Telefonundan çıkan veriler</h2>
-<p>Uygulama bazı içerikleri internetten yükler. Bu sırada aşağıdaki hizmetlere yalnızca belirtilen bilgiler gider:</p>
-<ul>
-<li><b>Harita (OpenStreetMap Vakfı):</b> harita görüntüleri yüklenirken IP adresin ve haritada baktığın bölge OpenStreetMap sunucularına iletilir. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OSM gizlilik politikası</a></li>
-<li><b>Adres bulma (Google):</b> konumundan şehir ve semt adını bulmak için telefonunun yerleşik konum hizmeti kullanılır. Android'de bu hizmeti Google sağlar ve koordinatları Google'a gönderebilir.</li>
-<li><b>Örnek ilan fotoğrafları (Unsplash):</b> örnek ilanların fotoğrafları Unsplash sunucularından yüklenir; bu sırada IP adresin iletilir.</li>
-<li><b>İletişim:</b> bir kullanıcıyla WhatsApp, telefon ya da e-posta ile iletişime geçmeyi sen seçersen ilgili uygulama açılır. O görüşme o uygulamanın gizlilik kurallarına tabidir.</li>
-</ul>
-<p>Bu hizmetlerin sunucuları yurt dışındadır (OpenStreetMap: Birleşik Krallık ve AB; Google ve Unsplash: ABD). Bu aktarım yalnızca senin uygulamayı kullanmanla ve yalnızca yukarıdaki bilgilerle sınırlıdır.</p>
+<h2>7. Saklama ve silme</h2>
+<p>Verilerin hesabın açık olduğu sürece saklanır. <i>Ayarlar › Hesabımı sil</i> ile profilin, iletişim bilgilerin, ilanların, fotoğrafların, mesajların (karşı tarafın ekranından da kalkar), yazdığın ve hakkında yazılan değerlendirmeler, favorilerin, engellerin, bildirim kimliğin ve Google bağlantın sunucudan silinir. Gönderdiğin şikâyetler, seninle bağı koparılarak saklanır. Ayrıntı: <a href="veri-silme.html">Verilerimi silme</a>.</p>
 
-<h2>5. Reklam, analiz, satış</h2>
-<p>Swapkin'de reklam ve analiz aracı yoktur. Kişisel verilerin satılmaz, reklam amacıyla paylaşılmaz.</p>
+<h2>8. Güvenlik</h2>
+<p>Bağlantı şifrelidir (HTTPS). Sunucudaki erişim kuralları, herkesin yalnız görmesine izin verilen kayıtlara ulaşmasını sağlar. Şikâyet edilen ilan ve hesapları inceleyip kaldırabilir ya da hesabı yasaklayabiliriz. Hiçbir sistem tam güvenli değildir; bir sorun fark edersen bize yaz.</p>
 
-<h2>6. Saklama ve silme</h2>
-<p>Verilerin, sen silene kadar telefonunda kalır. <i>Ayarlar › Hesabımı sil</i> ile hesabını, ilanlarını ve diğer verilerini telefonundan silebilirsin; fotoğraf ve videoların önbellekteki kopyaları telefon tarafından zamanla temizlenir. Uygulamayı kaldırmak da tüm verileri siler. Ayrıntı: <a href="veri-silme.html">Verilerimi silme</a>.</p>
-
-<h2>7. Hakların (KVKK m.11)</h2>
+<h2>9. Hakların (KVKK m.11)</h2>
 <p>Kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltilmesini ya da silinmesini isteme, aktarıldığı üçüncü kişileri bilme, itiraz etme ve zarara uğradıysan giderilmesini isteme hakkın vardır. Başvurunu yukarıdaki e-posta adresine gönderebilirsin; en geç 30 gün içinde yanıt veririz.</p>
 
-<h2>8. Yaş sınırı</h2>
+<h2>10. Yaş sınırı</h2>
 <p>Swapkin 18 yaşından küçükler için değildir.</p>
 
-<h2>9. Değişiklikler</h2>
-<p>Sunucu özellikleri (hesabının cihazlar arasında taşınması, diğer kullanıcılarla mesajlaşma gibi) eklendiğinde bu metin güncellenir ve değişiklik uygulamada bildirilir.</p>
+<h2>11. Değişiklikler</h2>
+<p>Bu metin güncellenebilir; önemli değişiklikler uygulamada bildirilir.</p>
 
 <p class="not"><a href="sartlar.html">Kullanım Şartları</a> · <a href="veri-silme.html">Verilerimi silme</a></p>
 </body>
